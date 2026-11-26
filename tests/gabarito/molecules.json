@@ -1,0 +1,240 @@
+{
+ "arquivo": "molecules-26-04453",
+ "doi": "10.3390/molecules26154453",
+ "tipo": "isolamento_previo",
+ "nota": "compostos isolados em trabalho anterior [13,14]: devem ir para revisão (isolamento prévio)",
+ "isolados_previos": [
+  [
+   "",
+   "Stachybotrychromene A"
+  ],
+  [
+   "",
+   "Stachybotrychromene B"
+  ],
+  [
+   "",
+   "Stachybotrychromene C"
+  ],
+  [
+   "",
+   "Stachybotrydial acetate"
+  ],
+  [
+   "",
+   "Acetoxystachybotrydial acetate"
+  ],
+  [
+   "",
+   "Stachybotrydial"
+  ],
+  [
+   "",
+   "Stachybotrysin B"
+  ],
+  [
+   "",
+   "Stachybotrylactam acetate"
+  ],
+  [
+   "",
+   "L-671"
+  ],
+  [
+   "",
+   "Stachybonoid D"
+  ],
+  [
+   "",
+   "Stachybotrysin C"
+  ],
+  [
+   "",
+   "Stachybotryamide"
+  ],
+  [
+   "",
+   "Satratoxin G"
+  ],
+  [
+   "",
+   "Satratoxin H"
+  ]
+ ],
+ "padroes": [
+  "emodin"
+ ],
+ "resultados": [
+  [
+   "",
+   "% inibição",
+   "=",
+   "26",
+   "%",
+   "CK2",
+   "Stachybotrychromene A"
+  ],
+  [
+   "",
+   "% inibição",
+   "=",
+   "47",
+   "%",
+   "CK2",
+   "Stachybotrychromene B"
+  ],
+  [
+   "",
+   "% inibição",
+   "=",
+   "95",
+   "%",
+   "CK2",
+   "Stachybotrychromene C"
+  ],
+  [
+   "",
+   "% inibição",
+   "=",
+   "96",
+   "%",
+   "CK2",
+   "Stachybotrydial acetate"
+  ],
+  [
+   "",
+   "% inibição",
+   "=",
+   "87",
+   "%",
+   "CK2",
+   "Acetoxystachybotrydial acetate"
+  ],
+  [
+   "",
+   "% inibição",
+   "=",
+   "72",
+   "%",
+   "CK2",
+   "Stachybotrydial"
+  ],
+  [
+   "",
+   "% inibição",
+   "=",
+   "50",
+   "%",
+   "CK2",
+   "Stachybotrysin B"
+  ],
+  [
+   "",
+   "% inibição",
+   "=",
+   "44",
+   "%",
+   "CK2",
+   "Stachybotrylactam acetate"
+  ],
+  [
+   "",
+   "% inibição",
+   "=",
+   "42",
+   "%",
+   "CK2",
+   "L-671"
+  ],
+  [
+   "",
+   "% inibição",
+   "=",
+   "47",
+   "%",
+   "CK2",
+   "Stachybonoid D"
+  ],
+  [
+   "",
+   "% inibição",
+   "=",
+   "37",
+   "%",
+   "CK2",
+   "Stachybotrysin C"
+  ],
+  [
+   "",
+   "% inibição",
+   "=",
+   "21",
+   "%",
+   "CK2",
+   "Stachybotryamide"
+  ],
+  [
+   "",
+   "% inibição",
+   "=",
+   "12",
+   "%",
+   "CK2",
+   "Satratoxin G"
+  ],
+  [
+   "",
+   "% inibição",
+   "=",
+   "10",
+   "%",
+   "CK2",
+   "Satratoxin H"
+  ],
+  [
+   "",
+   "IC50",
+   "=",
+   "0.32",
+   "µM",
+   "CK2",
+   "Stachybotrychromene C"
+  ],
+  [
+   "",
+   "IC50",
+   "=",
+   "0.69",
+   "µM",
+   "CK2",
+   "Stachybotrydial acetate"
+  ],
+  [
+   "",
+   "IC50",
+   "=",
+   "1.86",
+   "µM",
+   "CK2",
+   "Acetoxystachybotrydial acetate"
+  ],
+  [
+   "",
+   "IC50",
+   "=",
+   "4.43",
+   "µM",
+   "CK2",
+   "Stachybotrydial"
+  ],
+  [
+   "",
+   "IC50",
+   "=",
+   "13.42",
+   "µM",
+   "CK2",
+   "Stachybotrysin B"
+  ]
+ ]
+}

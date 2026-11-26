@@ -1,0 +1,27 @@
+[project]
+name = "lfqmminer"
+version = "1.0.0"
+description = "Extrator de compostos isolados, ensaios e resultados de artigos científicos (LFQMM/Unifal)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["pdfplumber>=0.11", "pypdfium2>=4.20", "openpyxl>=3.1", "requests>=2.31", "Pillow>=10"]
+
+[project.optional-dependencies]
+dnd = ["tkinterdnd2>=0.4"]
+dev = ["pytest>=8", "reportlab>=4", "pyinstaller>=6"]
+
+[project.gui-scripts]
+lfqmminer = "lfqmminer.gui:main"
+
+[project.scripts]
+lfqmminer-cli = "lfqmminer.__main__:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["lfqmminer*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

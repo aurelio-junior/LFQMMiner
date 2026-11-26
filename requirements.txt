@@ -1,0 +1,7 @@
+# Tudo open source e gratuito
+pdfplumber>=0.11      # leitura dos caracteres do PDF (MIT)
+pypdfium2>=4.20       # renderização das páginas (Apache/BSD)
+openpyxl>=3.1         # Excel (MIT)
+requests>=2.31        # IA online e Crossref (Apache)
+Pillow>=10            # imagens das páginas (HPND)
+tkinterdnd2>=0.4      # arrastar-e-soltar na janela (MIT) - opcional
